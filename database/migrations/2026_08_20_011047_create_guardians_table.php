@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('whatsapp');
-            $table->string('email')->unique()->nullable();
+            $table->string('email')->nullable();
             $table->enum('status', ['nuevo', 'contactado', 'convertido', 'descartado'])->default('nuevo');
             $table->boolean('data_authorization')->default(false);
             $table->timestamp('authorization_date')->nullable();

@@ -19,7 +19,7 @@ class SaveLeadRequest extends FormRequest
         return [
             'caregiverName' => 'required|string|max:255',
             'caregiverWhatsapp' => 'required|string|max:20',
-            'caregiverEmail' => 'nullable|email|max:255|unique:guardians,email',
+            'caregiverEmail' => 'nullable|email|max:255',
             'caregiverDataAuthorization' => 'required|accepted',
             'children' => 'required|array|min:1',
             'children.*.name' => 'required|string|max:255',
@@ -35,7 +35,6 @@ class SaveLeadRequest extends FormRequest
             'caregiverName.required' => 'El nombre del cuidador es obligatorio.',
             'caregiverWhatsapp.required' => 'El número de WhatsApp del cuidador es obligatorio.',
             'caregiverEmail.email' => 'El correo electrónico del cuidador debe ser una dirección de correo válida.',
-            'caregiverEmail.unique' => 'Este correo ya está registrado, ya recibimos tus datos',
             'caregiverDataAuthorization.required' => 'La autorización de datos es obligatoria.',
             'children.required' => 'Se requiere al menos un hijo.',
             'children.*.name.required' => 'El nombre del hijo es obligatorio.',
