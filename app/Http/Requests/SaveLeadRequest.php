@@ -23,7 +23,7 @@ class SaveLeadRequest extends FormRequest
             'caregiverDataAuthorization' => 'required|accepted',
             'children' => 'required|array|min:1',
             'children.*.name' => 'required|string|max:255',
-            'children.*.ageRange' => 'required|in:0-6,7-12,13-24,25-36',
+            'children.*.ageRange' => 'required|in:6-8,9-12,13-18,19-24,25-36',
             'children.*.gender' => 'nullable|string|max:20',
             'children.*.message' => 'nullable|string|max:500',
         ];
