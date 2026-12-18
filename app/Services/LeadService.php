@@ -24,17 +24,20 @@ class LeadService
 
             $guardian = Guardian::create($restructuredData);
 
-            foreach ($data['children'] as $childData) {
-                $child = [
-                    'name' => $childData['name'],
-                    'age_range' => $childData['ageRange'],
-                    'gender' => $childData['gender'] ?? null,
-                    'message' => $childData['message'] ?? null,
-                    'guardian_id' => $guardian->id,
-                ];
+            if($data['children'] != null) {
+                foreach ($data['children'] as $childData) {
+                    $child = [
+                        'name' => $childData['name'] ?? null,
+                        'age_range' => $childData['ageRange'] ?? null,
+                        'gender' => $childData['gender'] ?? null,
+                        'message' => $childData['message'] ?? null,
+                        'guardian_id' => $guardian->id,
+                    ];
 
-                Child::create($child);
+                    Child::create($child);
+                }
             }
+
 
             DB::commit();
             return $guardian->load('children');
