@@ -20,7 +20,7 @@ class Guardian extends Model
         'status',
         'data_authorization',
         'authorization_date',
-        'political_version',
+        'policy_version',
     ];
 
     protected $casts = [

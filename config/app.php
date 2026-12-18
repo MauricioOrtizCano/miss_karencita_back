@@ -124,7 +124,7 @@ return [
 
     'key' => env('APP_KEY'),
 
-    'policy_version' => env('POLICY_VERSION', 'v1.0'),
+    'policy_version' => env('POLICY_VERSION', '1.0'),
 
     'cipher' => 'AES-256-CBC',
 

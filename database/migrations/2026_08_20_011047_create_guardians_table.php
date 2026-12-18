@@ -19,7 +19,7 @@ return new class extends Migration
             $table->enum('status', ['nuevo', 'contactado', 'convertido', 'descartado'])->default('nuevo');
             $table->boolean('data_authorization')->default(false);
             $table->timestamp('authorization_date')->nullable();
-            $table->string('political_version')->nullable();
+            $table->string('policy_version')->nullable();
             $table->timestamps();
             $table->softDeletes();
         });
